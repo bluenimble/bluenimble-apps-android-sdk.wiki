@@ -36,3 +36,9 @@ This wiki contains examples on how to use components, events and services.
 
 ## Services:
 * <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/app/src/main/assets/bluenimble/pages/services/remote.json">Remote Service</a>
+
+## I18n static.json:
+* <a target="_target" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/app/src/main/assets/bluenimble/static.json">Static</a>
+
+## Themes:
+* <a target="_target" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/app/src/main/assets/bluenimble/themes/custom/theme.json">Theme</a>
