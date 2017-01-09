@@ -2,7 +2,7 @@ Welcome to the bluenimble-apps-android-sdk wiki!
 
 This wiki contains examples on how to use components, events and services.
 
-> You can access all the examples on the test application on <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble">the assets folder</a>
+> You can access all the examples on the test application on <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble">the assets folder</a>.
 
 ## Forms Component:
 * <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble/pages/forms/simple.json">Simple</a>
