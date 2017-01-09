@@ -102,3 +102,7 @@ Then register your awesome effect on <a href="https://github.com/bluenimble/blue
 `register (new AwesomeEffect ());`
 
 For concrete examples check <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/effects/impls">Default BNB-Apps-SDK Effects.</a>
+
+
+----
+For more customization, we strongly encourage you to take a look at the source code.
