@@ -101,12 +101,12 @@ public class AwesomeEffect implements Effect {
 }
 ```
 
-Then register your awesome effect on <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/effects/DefaultEffectsRegistry.java">DefaultEffectsRegistry</a> by simply writing:
+Then register your awesome effect in the <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/effects/EffectsRegistry.java">EffectsRegistry</a> by simply writing:
 
-`register (new AwesomeEffect ());`
+`[UIApplication Instance].getSpec ().effectsRegistry ().register (new AwesomeEffect ());`
 
-For concrete examples check <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/effects/impls">Default BNB-Apps-SDK Effects.</a>
+For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/effects/impls">BNB-Apps-SDK Out-Of-The-Box Effects.</a>
 
 
 ----
-For more customization, we strongly encourage you to take a look at the source code.
+For more customizations, browse the source code.
