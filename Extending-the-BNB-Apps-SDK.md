@@ -45,7 +45,7 @@ Now you can reffer to your component in the spec by awsome like any other compon
 
 `"awsome:id ? ? aStyle"`
 
-For concrete examples check <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/components/impls">Default BNB-Apps-SDK Components</a>
+For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/components/impls">BNB-Apps-SDK Out-Of-The-Box Components</a>
 
 
 ## Services:
@@ -77,7 +77,7 @@ Then register your service in the <a href="https://github.com/bluenimble/bluenim
 
 `[UIApplication Instance].getSpec ().backend ().register ("awesomeService", new AwesomeService ());`
 
-For concrete examples check <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/impls">Default BNB-Apps-SDK Services</a>
+For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/impls">BNB-Apps-SDK Out-Of-The-Box Services</a>
 
 
 ## Effects:
