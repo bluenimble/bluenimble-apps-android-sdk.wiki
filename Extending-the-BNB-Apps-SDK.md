@@ -73,7 +73,7 @@ public class AwesomeService implements Service {
 }
 ```
 
-Then register your service in the <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/Backend.java">DefaultBackend</a> by simply writing:
+Then register your service in the <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/Backend.java">Backend</a> by simply writing:
 
 `[UIApplication Instance].getSpec ().backend ().register ("awesomeService", new AwesomeService ());`
 
