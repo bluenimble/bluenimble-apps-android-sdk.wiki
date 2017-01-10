@@ -45,7 +45,7 @@ Now you can reffer to your component in the spec by awsome like any other compon
 
 `"awsome:id ? ? aStyle"`
 
-For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/components/impls">BNB-Apps-SDK Out-Of-The-Box Components</a>
+For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/components/impls">BlueNimble Out-Of-The-Box Components</a>
 
 
 ## Services:
@@ -77,7 +77,7 @@ Then register your service in the <a href="https://github.com/bluenimble/bluenim
 
 `[UIApplication Instance].getSpec ().backend ().register ("awesomeService", new AwesomeService ());`
 
-For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/impls">BNB-Apps-SDK Out-Of-The-Box Services</a>
+For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/impls">BlueNimble Out-Of-The-Box Services</a>
 
 
 ## Effects:
@@ -105,8 +105,8 @@ Then register your awesome effect in the <a href="https://github.com/bluenimble/
 
 `[UIApplication Instance].getSpec ().effectsRegistry ().register (new AwesomeEffect ());`
 
-For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/effects/impls">BNB-Apps-SDK Out-Of-The-Box Effects.</a>
+For working examples check out <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/effects/impls">BlueNimble Out-Of-The-Box Effects.</a>
 
 
 ----
-For more customizations, browse the source code.
+For more customizations, browse the source code or reach out!
