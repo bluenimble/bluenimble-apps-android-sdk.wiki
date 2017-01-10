@@ -7,7 +7,7 @@ This wiki contains examples on how to use components, events and services.
 ## Forms Component:
 * <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble/pages/forms/simple.json">Simple</a>
 * <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble/pages/forms/authentication.json">Authentication</a>
-* <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble/pages/forms/master-details.json">Master Details</a>
+* <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble/pages/forms/master-details.json">Master Detail</a>
 * <a target="_blank" href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/app/src/main/assets/bluenimble/pages/forms/wizard.json">Wizard</a>
 
 ## Lists Component:
