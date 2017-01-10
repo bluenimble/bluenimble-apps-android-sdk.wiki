@@ -5,7 +5,7 @@ Here is how to create your own:
 ```
 public class AwesomeComponentFactory extends AbstractComponentFactory {
 	
-	private static final String Id = "awesomeComponent";
+	private static final String Id = "awesome";
 	
 	public AwesomeComponentFactory () {
 		supportEvent (EventListener.Event.press);
@@ -37,9 +37,13 @@ public class AwesomeComponentFactory extends AbstractComponentFactory {
 }
 ```
 
-Then register your awesome component on <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/components/impls/DefaultComponentsRegistry.java">DefaultComponentsRegistry</a> by simply writing:
+Then register your component factory in the <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/components/ComponentsRegistry.java">ComponentsRegistry</a> by simply writing:
 
-`register (new AwesomeComponentFactory ());`
+`[UIApplication Instance].getSpec ().componentFactory ().register (new AwesomeComponentFactory ());`
+
+Now you can reffer to your component in the spec by awsome like any other component type such as text or button
+
+`"awsome:id ? ? aStyle"`
 
 For concrete examples check <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/ui/components/impls">Default BNB-Apps-SDK Components</a>
 
@@ -69,9 +73,9 @@ public class AwesomeService implements Service {
 }
 ```
 
-Then register your awesome service on <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/impls/DefaultBackend.java">DefaultBackend</a> by simply writing:
+Then register your service in the <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/blob/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/Backend.java">DefaultBackend</a> by simply writing:
 
-`register ("awesomeService", new AwesomeService ());`
+`[UIApplication Instance].getSpec ().backend ().register ("awesomeService", new AwesomeService ());`
 
 For concrete examples check <a href="https://github.com/bluenimble/bluenimble-apps-android-sdk/tree/master/sdk/src/main/java/com/bluenimble/apps/sdk/backend/impls">Default BNB-Apps-SDK Services</a>
 
